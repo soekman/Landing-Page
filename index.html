@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Remix Icon -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+        <!-- sumber dari Scroll reveal yang digunakan -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- memanggil file javascript yang sudah di buat -->
+    <script src="main.js"></script>
+  </body>
+</html>
+  </head>
+  <body>
+    <header class="header">
+      <nav>
+        <div class="nav__bar">
+          <div class="logo">
+            <a href="#"><img src="assets/logo.png" alt="logo" /></a>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#explore">Explore</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn nav__btn">Book Now</button>
+      </nav>
+      <div class="section__container header__container" id="home">
+        <p>Stylist - Cool - Friendly</p>
+        <h1>Make Your Journey Better<br />Drive <span>Bike</span>.</h1>
+      </div>
+    </header>
+    <section class="section__container booking__container">
+        <form action="#" class="booking__form">
+            <div class="input__group">
+                <span><i class="ri-motorbike-fill"></i></span>
+                <div>
+                    <label for="buy">BUY</label>
+                    <input type="text" placeholder="Buy" />
+                </div>
+            </div>
+            <div class="input__group">
+                <span><i class="ri-shopping-cart-2-fill"></i></span>
+                <div>
+                    <label for="sell">SELL</label>
+                    <input type="text" placeholder="Sell" />
+                </div>
+            </div>
+            <div class="input__group">
+            <span><i class="ri-eye-fill"></i></span>
+            <div>
+                <label for="view">VIEW</label>
+                <input type="text" placeholder="View" />
+            </div>
+            <div class="input__group input__btn">
+                <button class="btn">Search</button>
+            </div>
+        </form>
+    </section>
+    <section class="section__container about__container" id="about">
+  <div class="about__image">
+    <img src="assets/about.png" alt="about" />
+  </div>
+  <div class="about__content">
+    <p class="section__subheader">ABOUT US</p>
+    <h2 class="section__header">The Best Journey Start Here!</h2>
+    <p class="section__description">
+      With a focus on quality safety and comfort, personalized experiences,
+      and seamless booking, our platform is dedicated to ensuring that every
+      biker embarks on their dream ride with confidence and excitement.
+    </p>
+    <div class="about__btn">
+      <button class="btn">Read More</button>
+    </div>
+  </div>
+</section>
+  </body>
+</html>
