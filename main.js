@@ -55,6 +55,7 @@ ScrollReveal().reveal(".about__content .section__description", {
 ScrollReveal().reveal(".about__btn", {
   ...scrollRevealOption,
   delay: 2000,
+<<<<<<< HEAD
 });
 
 ScrollReveal().reveal(".room__card", {
@@ -67,4 +68,6 @@ ScrollReveal().reveal(".service__list li", {
   ...scrollRevealOption,
   interval: 500,
   origin: "right",
+=======
+>>>>>>> 79df28cf40a4d3a8949309f324eac81728d84bf3
 });
